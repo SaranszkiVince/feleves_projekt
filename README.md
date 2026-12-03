@@ -1,12 +1,17 @@
-# <Az app neve>: <A weboldalam bizonyos orságokról ad illem szabályokat illetve egyébb tudnivalókat, összegezve és válogatva.>
+# <Atlas Trivia> A weboldalam bizonyos országokról ad illem szabályokat illetve egyébb tudnivalókat, összegezve és válogatva.
 
-Hallgató: <Sáránszki Vince Szeráf>  ·  Platform: <reszponzív web>
-Figma tervfájl: <link, "anyone with the link can view">
-FigJam kutatási tábla: <link, "anyone with the link can view">
-Prototípus: <link, a 6. lépésből>
+Hallgató: Sáránszki Vince Szeráf  
+
+Platform: reszponzív web
+
+Figma tervfájl: https://www.figma.com/board/lcroBlktv64l89N0Qmso2h/AtlasTriviaTest?node-id=0-1&t=ELKqt1wnXaySw5wk-1
+
+FigJam kutatási tábla: https://www.figma.com/board/ia2jvdgGOs8ltgPrdAKrYS/affinity-map?node-id=1-105&t=ELKqt1wnXaySw5wk-1
+
+Prototípus: 
 
 ## Az ötlet egy mondatban
-<App> segít <az utazni készülő embereknek>, hogy <egy helyen megnézzhessenek bizonyos fontos tudnivalókat a cél országukkal kapcsolatban>, amikor <egyébb esetben külön kéne bizonyos információkra rákeresniük>.
+Az Atlas Trivia segít az utazni készülő embereknek, hogy egy helyen megnézzhessenek bizonyos fontos tudnivalókat a cél országukkal kapcsolatban, amikor egyébb esetben külön kéne bizonyos információkra rákeresniük.
 
 ## Állapot
 - [✓] 1. lépés · Ötlet és referenciák (határidő: 2. alkalom)
