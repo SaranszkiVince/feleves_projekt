@@ -1,8 +1,10 @@
 Problémamegfogalmazás
+
 Sándor számára kell egy mód arra, hogy minél több infót összegyűjtsön, olyanokat is amiket amúgy sokan elfelejtenek, mert így pénzt és más kellemetlen szituációkat spórolhat meg.
 Ma elolvashat több cikket, megkérdezhet barátokat, de ez nem működik, amikor sokmindent mind az oldalak, mind a barátai szintén elfelejtenek említeni.
 
 How Might We:
+
 Hogyan tudnánk elérni, hogy Sándor minél több infót gyűjtsön, végtelen mennyiségű céltalan weboldal lapozgatás nélkül?
 Hogyan tudnánk elérni, hogy Sándor magabiztosabb legyen, kételyek nélkül?
 Hogyan tudnánk elérni, hogy Sándor minél több ismerősével beszéljen, anélkül hogy a mi oldalunkon kívül még máshol kutatnia kelljen?
