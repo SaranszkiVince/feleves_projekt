@@ -1,4 +1,4 @@
-# <Atlas Trivia> A weboldalam bizonyos országokról ad illem szabályokat illetve egyébb tudnivalókat, összegezve és válogatva.
+# <Atlas Trivia> A weboldalam bizonyos országok illemszabályairól, és egyéb tulajdonságairól ad udást, összegezve és válogatva.
 
 Hallgató: Sáránszki Vince Szeráf  
 
