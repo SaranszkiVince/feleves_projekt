@@ -1,4 +1,8 @@
-# <Atlas Trivia> A weboldalam bizonyos országok illemszabályairól, és egyéb tulajdonságairól ad tudást, összegezve és válogatva.
+# Atlas Trivia 
+
+<img src="04-structure\img\atlastrivialogo.png">
+
+A weboldalam bizonyos országok illemszabályairól, és egyéb tulajdonságairól ad tudást, összegezve és válogatva.
 
 Hallgató: Sáránszki Vince Szeráf  
 
@@ -17,7 +21,7 @@ Az Atlas Trivia segít az utazni készülő embereknek, hogy egy helyen megnézz
 - [x] 1. lépés · Ötlet és referenciák (határidő: 2. alkalom)
 - [/] 2. lépés · Benchmark és interjúk (határidő: 3. alkalom)
 - [x] 3. lépés · Insightok, perszóna, journey map, probléma (határidő: 4. alkalom)
-- [ ] 4. lépés · Koncepció, oldaltérkép, user flow, drótvázak (határidő: 5. alkalom)
+- [x] 4. lépés · Koncepció, oldaltérkép, user flow, drótvázak (határidő: 5. alkalom)
 - [ ] 5. lépés · UI kit, képernyők, heurisztikus értékelés (határidő: 6. alkalom)
 - [ ] 6. lépés · Prototípus, teszt, esettanulmány (határidő: záró bemutató)
 
