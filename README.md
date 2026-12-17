@@ -1,4 +1,4 @@
-# Atlas Trivia 
+# AtlasTrivia 
 
 <img src="04-structure\img\atlastrivialogo.png">
 
