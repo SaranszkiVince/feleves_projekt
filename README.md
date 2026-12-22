@@ -2,7 +2,7 @@
 
 <img src="04-structure\img\atlastrivialogo.png">
 
-## Az projekt célja: A weboldalam bizonyos országok illemszabályairól, és egyéb tulajdonságairól ad tudást, összegezve és válogatva.
+## A projekt célja: A weboldalam bizonyos országok illemszabályairól, és egyéb tulajdonságairól ad tudást, összegezve és válogatva.
 
 Hallgató: Sáránszki Vince Szeráf  
 
