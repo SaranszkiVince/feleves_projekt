@@ -10,7 +10,8 @@ Cél: Ezúttal minél inkább fel szeretne készülni a külföldi útjára, hog
 
 Viselkedés: Hogy információhoz jusson az úti céljáról, megkérdezi az utazásban jártasabb barátait, tudnak-e adni mondani valamit, amire ő nem gondolt, különböző cikkeket keres róla, és a Google Gemini-vel is sokat beszélget (még ha nem is az a célja, a keresései alatt sokszor belefut az AI válaszaiba.)
 "Az úti cél eldöntését követően megkerestem pár idegenvezető ismerősömet hogy küldjenek anyagokat az adott országról és meséljenek róla. Utána elolvastam a küldött anyagokat, valamint csomó véleményt olvastam az interneten, illetve hogy bizonyos utazási irodák mit ajánlanak az utazás napjaira, mit érdemes tudni a helyről, pl. milyen oltásokat ajánlanak. Utána lefoglaltam a jegyeket, és vártam az utazást, de közben folyamatosan böngésztem az internetet."
-“Segítséget kérsz mástól, minél többen nézitek az információt, annál többet segít.” - P1, P2
+“Segítséget kérsz mástól, minél többen nézitek az információt, annál többet segít.” 
+"Néha barátokkal is szoktam beszélni." - P1, P2, P3
 
 
 Frusztrációk: Vannak olyan infók, amiket lehetetlen megtalálni a nélkül, hogy kifejezetten keresné őket, az ismerőseiben, akik pedig esetleg tudnak róla, fel sem merül hogy Sándor nem tudja azokat. Még ha valami eszébe jut sem biztos, hogy egyszerűen megtalálja, van hogy több forrást is végig kell járnia, hogy megtalálja.
